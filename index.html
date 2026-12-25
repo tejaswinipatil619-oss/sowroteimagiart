@@ -1,1 +1,823 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#17151D">
+  <meta name="description"
+    content="Discover original artworks and contemporary paintings at Sowroteimagiart. Explore expressive art and find a piece for your space.">
+
+  <meta name="author" content="Sowroteimagiart">
+
+  <title>Sowroteimagiart | Contemporary Art Gallery</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Theme initialization -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("sowrotei-theme");
+      const systemDark = window.matchMedia(
+        "(prefers-color-scheme: dark)"
+      ).matches;
+
+      document.documentElement.dataset.theme =
+        savedTheme || (systemDark ? "dark" : "light");
+    })();
+  </script>
+
+</head>
+
+<body>
+
+  <!-- PAGE LOADER -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-logo">S.</div>
+    <span>Sowroteimagiart</span>
+  </div>
+
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <p>Art that makes your space unforgettable.</p>
+  </div>
+
+
+  <!-- NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+
+    <nav class="navbar container">
+
+      <a href="#home" class="brand" aria-label="Sowroteimagiart Home">
+
+        <span class="brand-symbol">S</span>
+
+        <span class="brand-name">
+          Sowroteimagiart
+        </span>
+
+      </a>
+
+
+      <button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+
+        <i class="fa-solid fa-bars"></i>
+
+      </button>
+
+
+      <div class="nav-links" id="navLinks">
+
+        <a href="#home" class="nav-link active">Home</a>
+
+        <a href="#featured" class="nav-link">Featured</a>
+
+        <a href="#gallery" class="nav-link">Gallery</a>
+
+        <a href="#about" class="nav-link">About</a>
+
+        <a href="#contact" class="nav-link">Contact</a>
+
+      </div>
+
+
+      <div class="nav-actions">
+
+        <button class="icon-button"
+          id="searchToggle"
+          aria-label="Search artworks">
+
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+        </button>
+
+
+        <a href="#gallery"
+          class="wishlist-link"
+          aria-label="View wishlist">
+
+          <i class="fa-regular fa-heart"></i>
+
+          <span id="wishlistCount">0</span>
+
+        </a>
+
+
+        <button class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch colour theme">
+
+          <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+
+        <a href="#gallery" class="nav-cta">
+          Explore Art <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+      </div>
+
+    </nav>
+
+
+    <!-- SEARCH PANEL -->
+    <div class="search-panel" id="searchPanel">
+
+      <input type="search"
+        id="globalSearch"
+        placeholder="Search paintings and artworks..."
+        aria-label="Search artworks">
+
+      <button id="closeSearch" aria-label="Close search">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+
+      <div class="hero-background"></div>
+
+      <div class="hero-overlay"></div>
+
+
+      <div class="hero-content container">
+
+        <div class="hero-copy">
+
+          <span class="eyebrow">
+            THE ART OF EXPRESSION
+          </span>
+
+          <h1>
+            Art Beyond<br>
+            <span>Ordinary.</span>
+          </h1>
+
+          <p>
+            Discover original artworks that transform
+            spaces into stories and emotions into colours.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a href="#gallery" class="button button-primary">
+              Explore Collection
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#about" class="button button-outline">
+              Discover Our Story
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- Floating artwork placeholders -->
+
+        <div class="hero-artwork hero-artwork-one">
+          <div class="art-placeholder art-placeholder-one"></div>
+        </div>
+
+        <div class="hero-artwork hero-artwork-two">
+          <div class="art-placeholder art-placeholder-two"></div>
+        </div>
+
+        <div class="hero-artwork hero-artwork-three">
+          <div class="art-placeholder art-placeholder-three"></div>
+        </div>
+
+
+        <div class="hero-bottom">
+
+          <span>ORIGINAL ARTWORKS</span>
+
+          <span>CREATED WITH PASSION</span>
+
+          <a href="#featured">
+            SCROLL TO EXPLORE
+            <i class="fa-solid fa-arrow-down"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro-section section-padding">
+
+      <div class="container intro-content">
+
+        <span class="eyebrow">A WORLD OF CREATIVITY</span>
+
+        <h2>
+          Every artwork has a story.
+          <span>Find the one that speaks to you.</span>
+        </h2>
+
+        <p>
+          Explore a curated collection of original paintings,
+          artistic expressions and timeless creative pieces.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- FEATURED ARTWORK -->
+    <section class="featured-section section-padding"
+      id="featured">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <span class="eyebrow">HANDPICKED FOR YOU</span>
+            <h2>Featured <span>Artwork.</span></h2>
+          </div>
+
+          <a href="#gallery" class="text-link">
+            View All Artworks
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+        </div>
+
+
+        <div class="featured-grid" id="featuredGrid">
+
+          <!-- Featured artworks will load from JavaScript -->
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ARTISTIC BANNER -->
+    <section class="art-banner">
+
+      <div class="art-banner-overlay"></div>
+
+      <div class="container art-banner-content">
+
+        <span class="eyebrow">ART FOR YOUR WORLD</span>
+
+        <h2>
+          Make your walls<br>
+          <span>tell a story.</span>
+        </h2>
+
+        <a href="#gallery" class="button button-light">
+          Discover the Collection
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- ARTWORK GALLERY -->
+    <section class="gallery-section section-padding"
+      id="gallery">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <span class="eyebrow">THE ART COLLECTION</span>
+            <h2>Explore Our <span>Gallery.</span></h2>
+          </div>
+
+          <p>
+            Find artwork that reflects your personality
+            and complements your space.
+          </p>
+
+        </div>
+
+
+        <!-- Search and filters -->
+
+        <div class="gallery-toolbar">
+
+          <div class="gallery-filters" id="galleryFilters">
+
+            <button class="filter-btn active"
+              data-category="all">
+              All Art
+            </button>
+
+            <button class="filter-btn"
+              data-category="abstract">
+              Abstract
+            </button>
+
+            <button class="filter-btn"
+              data-category="nature">
+              Nature
+            </button>
+
+            <button class="filter-btn"
+              data-category="portrait">
+              Portraits
+            </button>
+
+            <button class="filter-btn"
+              data-category="minimal">
+              Minimal
+            </button>
+
+          </div>
+
+
+          <select id="sortArtworks"
+            aria-label="Sort artworks">
+
+            <option value="default">Sort By</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="newest">Newest First</option>
+
+          </select>
+
+        </div>
+
+
+        <div class="artwork-grid" id="artworkGrid">
+
+          <!-- Artwork cards will be rendered by JavaScript -->
+
+        </div>
+
+
+        <div class="gallery-empty" id="galleryEmpty" hidden>
+
+          <i class="fa-regular fa-image"></i>
+
+          <h3>No artworks found</h3>
+
+          <p>Try another category or search term.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ARTIST STORY -->
+    <section class="about-section section-padding"
+      id="about">
+
+      <div class="container about-grid">
+
+        <div class="about-visual">
+
+          <div class="about-image-main"></div>
+
+          <div class="about-image-small"></div>
+
+          <span class="about-decor">ART IS AN EXPERIENCE</span>
+
+        </div>
+
+
+        <div class="about-content">
+
+          <span class="eyebrow">BEHIND THE CANVAS</span>
+
+          <h2>
+            The Artist<br>
+            <span>Behind The Art.</span>
+          </h2>
+
+          <p>
+            Every creation begins with an idea,
+            a feeling and a little imagination.
+            Discover the creative journey behind
+            Sowroteimagiart.
+          </p>
+
+          <a href="#contact" class="button button-primary">
+            Connect With Us
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="benefits-section section-padding">
+
+      <div class="container">
+
+        <div class="section-heading centered">
+
+          <span class="eyebrow">THE SOWROTEIMAGIART EXPERIENCE</span>
+
+          <h2>Art Worth <span>Discovering.</span></h2>
+
+        </div>
+
+
+        <div class="benefits-grid">
+
+          <article class="benefit-card">
+
+            <i class="fa-solid fa-palette"></i>
+
+            <h3>Original Creativity</h3>
+
+            <p>Explore artwork created with individual artistic expression.</p>
+
+          </article>
+
+
+          <article class="benefit-card">
+
+            <i class="fa-regular fa-image"></i>
+
+            <h3>Curated Collection</h3>
+
+            <p>Discover carefully presented artworks across different styles.</p>
+
+          </article>
+
+
+          <article class="benefit-card">
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            <h3>Easy Shopping</h3>
+
+            <p>Continue securely to Amazon to purchase available artworks.</p>
+
+          </article>
+
+
+          <article class="benefit-card">
+
+            <i class="fa-regular fa-comments"></i>
+
+            <h3>Customer Support</h3>
+
+            <p>Reach out to us for artwork-related questions and assistance.</p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section section-padding">
+
+      <div class="container newsletter-content">
+
+        <span class="eyebrow">STAY INSPIRED</span>
+
+        <h2>
+          A little art in your<br>
+          <span>everyday life.</span>
+        </h2>
+
+        <p>
+          Join our creative community to hear about
+          new collections and original artworks.
+        </p>
+
+        <form id="newsletterForm" class="newsletter-form">
+
+          <input type="email"
+            id="newsletterEmail"
+            placeholder="Enter your email address"
+            autocomplete="email"
+            required>
+
+          <button type="submit" class="button button-primary">
+            Subscribe
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+        </form>
+
+        <p class="form-message" id="newsletterMessage"
+          aria-live="polite"></p>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact-section section-padding"
+      id="contact">
+
+      <div class="container contact-grid">
+
+        <div class="contact-info">
+
+          <span class="eyebrow">LET'S CONNECT</span>
+
+          <h2>
+            Have a question?<br>
+            <span>We'd love to hear.</span>
+          </h2>
+
+          <p>
+            Need help with an artwork or have a collaboration
+            enquiry? Send us a message.
+          </p>
+
+          <div class="contact-note">
+            <i class="fa-regular fa-envelope"></i>
+            <span>We welcome your enquiries.</span>
+          </div>
+
+        </div>
+
+
+        <form id="contactForm" class="contact-form">
+
+          <label for="customerName">Your Name</label>
+
+          <input type="text"
+            id="customerName"
+            name="name"
+            placeholder="Enter your name"
+            autocomplete="name"
+            required>
+
+
+          <label for="customerEmail">Email Address</label>
+
+          <input type="email"
+            id="customerEmail"
+            name="email"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required>
+
+
+          <label for="customerSubject">Subject</label>
+
+          <input type="text"
+            id="customerSubject"
+            name="subject"
+            placeholder="How can we help?"
+            required>
+
+
+          <label for="customerMessage">Your Message</label>
+
+          <textarea id="customerMessage"
+            name="message"
+            rows="5"
+            placeholder="Write your message here..."
+            required></textarea>
+
+
+          <button type="submit" class="button button-primary">
+
+            Send Message
+            <i class="fa-solid fa-paper-plane"></i>
+
+          </button>
+
+          <p id="contactMessage"
+            class="form-message"
+            aria-live="polite"></p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="faq-section section-padding">
+
+      <div class="container">
+
+        <div class="section-heading centered">
+
+          <span class="eyebrow">NEED SOME HELP?</span>
+
+          <h2>Frequently Asked <span>Questions.</span></h2>
+
+        </div>
+
+
+        <div class="faq-list">
+
+          <details class="faq-item">
+
+            <summary>How can I purchase an artwork?</summary>
+
+            <p>
+              Select your favourite artwork and use its
+              Buy on Amazon link to continue to the product page.
+            </p>
+
+          </details>
+
+
+          <details class="faq-item">
+
+            <summary>Are the artworks original?</summary>
+
+            <p>
+              Artwork descriptions will provide details
+              about each individual piece.
+            </p>
+
+          </details>
+
+
+          <details class="faq-item">
+
+            <summary>Where can I find pricing and availability?</summary>
+
+            <p>
+              Visit the individual Amazon product page
+              for current pricing and availability.
+            </p>
+
+          </details>
+
+
+          <details class="faq-item">
+
+            <summary>How can I contact the artist?</summary>
+
+            <p>
+              Use the contact form on this website
+              to send your enquiry.
+            </p>
+
+          </details>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+
+        <a href="#home" class="brand">
+
+          <span class="brand-symbol">S</span>
+
+          <span class="brand-name">
+            Sowroteimagiart
+          </span>
+
+        </a>
+
+        <p>
+          A creative space celebrating
+          original art and imagination.
+        </p>
+
+      </div>
+
+
+      <div class="footer-links">
+
+        <h3>Explore</h3>
+
+        <a href="#home">Home</a>
+        <a href="#featured">Featured Art</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+
+      </div>
+
+
+      <div class="footer-links">
+
+        <h3>Customer Care</h3>
+
+        <a href="#faq">FAQs</a>
+        <a href="#contact">Contact</a>
+        <a href="#policies">Shipping & Returns</a>
+        <a href="#policies">Privacy Policy</a>
+
+      </div>
+
+
+      <div class="footer-social">
+
+        <h3>Follow Our Journey</h3>
+
+        <div class="social-icons">
+
+          <a href="#"
+            aria-label="Instagram"
+            rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="#"
+            aria-label="Pinterest"
+            rel="noopener noreferrer">
+            <i class="fa-brands fa-pinterest-p"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom container">
+
+      <p>
+        © <span id="currentYear"></span>
+        Sowroteimagiart. All rights reserved.
+      </p>
+
+      <a href="#home">Back to top ↑</a>
+
+    </div>
+
+  </footer>
+
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop"
+    class="back-to-top"
+    aria-label="Back to top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+  </button>
+
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastMessage"
+    class="toast-message"
+    role="status"
+    aria-live="polite"></div>
+
+
+  <!-- MAIN JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
